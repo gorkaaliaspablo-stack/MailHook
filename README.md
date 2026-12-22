@@ -67,26 +67,7 @@ python mailhook.py correo.eml --vt
 
 No se suben archivos, pero sí se envían a VirusTotal los hashes de los adjuntos y las URLs completas. No guardes la clave en el código ni en el repositorio.
 
-## Pruebas
 
-```
-python -m unittest -v
-```
-
-`ejemplo_phishing.eml` debe dar ALTO y `ejemplo_legitimo.eml`, BAJO. Ambos son ficticios e inofensivos.
-
-## Estructura
-
-```
-MailHook/
-├── Abrir MailHook.pyw
-├── mailhook.py
-├── test_mailhook.py
-├── ejemplo_phishing.eml
-├── ejemplo_legitimo.eml
-├── requirements.txt
-└── README.md
-```
 
 ## Limitaciones
 
@@ -97,3 +78,5 @@ MailHook/
 - No lee códigos QR, texto en imágenes, macros ni el interior de los PDF.
 - No admite archivos `.msg` de Outlook.
 - Los pesos son heurísticos y conviene ajustarlos a cada entorno.
+
+  
