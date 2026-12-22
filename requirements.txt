@@ -1,0 +1,2 @@
+# MailHook SOC no necesita librerías externas.
+# Solo usa la librería estándar de Python (3.9 o superior).
